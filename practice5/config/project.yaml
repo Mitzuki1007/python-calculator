@@ -1,0 +1,10 @@
+name: Python Calculator
+version: "1.0"
+developer: Mitzuki
+features:
+  - addition
+  - subtraction
+  - multiplication
+  - division
+  - arithmetic_mean
+debug: false

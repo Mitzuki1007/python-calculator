@@ -1,0 +1,6 @@
+$kind: http-request
+name: http://localhost:8000/data.json
+description: ""
+url: http://localhost:8000/data.json
+method: GET
+order: 4000
